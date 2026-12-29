@@ -2,11 +2,13 @@
 <html lang="zh-TW">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>2026活動總回顧</title>
 
-  <!-- 在雲端加字體 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+  <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 
   <style>
@@ -70,6 +72,7 @@
       border-radius: 8px;
       display: block;
       cursor: pointer;
+      background-color: rgba(43, 34, 30, 0.16);
     }
     .gig-title {
       font-size: 13px;
@@ -165,6 +168,7 @@
       object-fit: cover;
       border-radius: 10px;
       display: block;
+      background-color: rgba(43, 34, 30, 0.1);
     }
     .modal-gallery img.single-photo {
       grid-column: 1 / -1;
@@ -261,14 +265,14 @@
   </style>
 </head>
 
-<body style="margin: 0; color: #ffffff; background-image: url('https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212_215039.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+<body data-bg="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212_215039.jpg" style="margin: 0; color: #ffffff; background-color: #3a2e28; background-size: cover; background-position: center; background-attachment: fixed;">
 
   <!-- 頂部錨點與導覽列 -->
   <div id="top" style="position: relative; top: 0; scroll-margin-top: 120px;"></div>
   <nav style="background-color: #2b221e; text-align: right; padding: 25px 60px; position: sticky; top: 0; z-index: 1000;">
     <a href="#top" style="color: #ffffff; text-decoration: underline; text-underline-offset: 6px; font-family: 'Segoe UI Light', 'Helvetica Neue', sans-serif; font-size: 17px; font-weight: 300; letter-spacing: 2.5px; margin: 0 25px;">HOME</a>
     <a href="#moments" style="color: #ffffff; text-decoration: underline; text-underline-offset: 6px; font-family: 'Segoe UI Light', 'Helvetica Neue', sans-serif; font-size: 17px; font-weight: 300; letter-spacing: 2.5px; margin: 0 25px;">MOMENTS</a>
-    <a href="#contact" style="color: #ffffff; text-decoration: underline; text-underline-offset: 6px; font-family: 'Segoe UI Light', 'Helvetica Neue', sans-serif; font-size: 17px; font-weight: 300; letter-spacing: 2.5px; margin: 0 25px;">CONTACT</a>
+    <a href="#recap" style="color: #ffffff; text-decoration: underline; text-underline-offset: 6px; font-family: 'Segoe UI Light', 'Helvetica Neue', sans-serif; font-size: 17px; font-weight: 300; letter-spacing: 2.5px; margin: 0 25px;">RECAP</a>
   </nav>
 
   <!-- 雙欄大盒子 -->
@@ -279,14 +283,14 @@
       <h1 style="text-align: center; margin-bottom: 48px; scroll-margin-top: 100px;">HOME 首頁</h1>
       <div style="background-color: rgba(215, 207, 198, 0.35); backdrop-filter: blur(8px); border-radius: 16px; padding: 32px; border: 1px solid rgba(255, 255, 255, 0.35);">
         <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px;">
-          <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610_224635.jpg" style="width: 330px; height: 430px; max-width: 100%; object-fit: cover; border-radius: 12px; flex-shrink: 0;">
+          <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610_224635.jpg" fetchpriority="high" decoding="async" style="width: 330px; height: 430px; max-width: 100%; object-fit: cover; border-radius: 12px; flex-shrink: 0; background-color: rgba(43, 34, 30, 0.2);">
           <div style="flex: 1; min-width: 220px;">
             <h2 style="margin-top: 0; margin-bottom: 16px; font-size: 28px; color: #1f1a17; letter-spacing: 1px; text-align: center;">About me...</h2>
             <p style="line-height: 1.9; font-size: 16px; margin: 0 0 14px 0; color: #2c2521;">
-              我叫潘怡臻！是個很喜歡看演出；也喜歡拿著相機趴趴走的人，從2024年只在雙北看表演，到2026年踩點了台灣西半部各個城市的演出活動(明年會嘗試把足跡跨到東半部的)。
+              我叫潘怡臻！是個很喜歡看演出，也喜歡拿著相機趴趴走的人。
             </p>
             <p style="line-height: 1.9; font-size: 16px; margin: 0; color: #2c2521;">
-              今年應該參加了近三十場活動(雖然大部分都是為了看理想混蛋)，也看了很多不同藝人的專場，去了很多學校，感覺要留下點什麼來紀念豐富的2026......接下來我會分享一些我覺得印象深刻的演出活動，還有一些跑現場拍的照片:D
+              今年應該參加了近三十場活動（雖然大部分都是為了看理想混蛋），也看了很多不同藝人的專場，去了很多學校，感覺要留下點什麼來紀念豐富的 2026……接下來我會分享一些我覺得印象深刻的演出活動，還有一些跑現場拍的照片 :D
             </p>
           </div>
         </div>
@@ -296,7 +300,7 @@
       <p style="text-align: center; margin: 0 0 32px 0;">
         <span style="display: inline-block; background-color: rgba(43, 34, 30, 0.78); color: #f6f2ed; font-size: 14px; letter-spacing: 1px; line-height: 1.7; padding: 8px 22px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.25);">
           ✦ 點擊底下任一張照片，可以看每場的小故事跟更多現場照 ✦<br>
-          (預告：八月的三場活動非常精采，尤其是8/1)
+          （預告：八月的三場活動非常精采，尤其是 8/1）
         </span>
       </p>
 
@@ -313,64 +317,64 @@
 
             <div class="photo-grid">
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260102_171821.jpg"
+                <img decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260102_171821.jpg"
                      data-title="1/2 Sabrina胡恂舞台北專場"
-                     data-story="從2025搶完票後就好期待Sabrina的專場！！果真是場非常治癒且感動的演出
+                     data-story="從 2025 搶完票後就好期待 Sabrina 的專場！！果真是場非常治癒且感動的演出。
 
-演唱會是採無序號排隊入場，所以我提早了幾個小時到現場排隊，但天真的我小看了冬天的氣溫，在外面排隊時冷到一直發抖，還好當天有好心的粉絲買了暖暖包發給大家，不然我可能在進場前就不行了(？)"
+演唱會是採無序號排隊入場，所以我提早了幾個小時到現場排隊，但天真的我小看了冬天的氣溫，在外面排隊時冷到一直發抖，還好當天有好心的粉絲買了暖暖包發給大家，不然我可能在進場前就不行了（？）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260102_201957%20(3)%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260102_194131.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">1/2 Sabrina胡恂舞台北專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260124_180355.jpg"
+                <img decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260124_180355.jpg"
                      data-title="1/24 玟星台北專場"
-                     data-story="第一個追的團(藝人)就是MAMAMOO，從2021開始到現在也已經5年了(雖然2024開始跑去瘋某台灣樂團)，但人還是要莫忘初衷回到漂亮歐膩的懷抱(？？)
+                     data-story="第一個追的團（藝人）就是 MAMAMOO，從 2021 開始到現在也已經 5 年了（雖然 2024 開始跑去瘋某台灣樂團），但人還是要莫忘初衷回到漂亮歐膩的懷抱（？？）。
 
-玟星是我在媽木裡最喜歡的成員，又帥又漂亮誰能不愛，然後今年的場地終於是在北流不是在ticc了...我愛北流！！"
+玟星是我在媽木裡最喜歡的成員，又帥又漂亮誰能不愛！然後今年的場地終於是在北流不是在 TICC 了……我愛北流！！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260124_180841.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">1/24 玟星台北專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260130_185333.jpg"
+                <img decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260130_185333.jpg"
                      data-title="1/30 163braces台北專場"
-                     data-story="163braces是我高中朋友喜歡的歌手，高一的時候她們在我旁邊一直說五朵雲(163本名：吳朵芸)我還想這到底是甚麼，直到真正踏進華語圈後才慢慢認識哈哈
+                     data-story="163braces 是我高中朋友喜歡的歌手，高一的時候她們在我旁邊一直說五朵雲（163 本名：吳朵芸），我還想這到底是甚麼，直到真正踏進華語圈後才慢慢認識哈哈。
 
-真的非常喜歡樂團編制的演出，舞台造景也非常酷！可惜專場結束後時間太晚就沒有去排簽名......"
+真的非常喜歡樂團編制的演出，舞台造景也非常酷！可惜專場結束後時間太晚，就沒有去排簽名……"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/PSX_20260130_234302.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">1/30 163braces台北專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/retouch_2026020722074543.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/retouch_2026020722074543.jpg"
                      data-title="2/7 來電祭"
-                     data-story="會跑這場活動是因為想聽守夜人，剛好我打工下班後能接得上他們的演出時間，所以就決定衝一波。聽完守夜人後本來想直接回家休息，但接下來演出的甜約翰現場魅力太強大，所以就留到結束了哈哈
+                     data-story="會跑這場活動是因為想聽守夜人，剛好我打工下班後能接得上他們的演出時間，所以就決定衝一波。聽完守夜人後本來想直接回家休息，但接下來演出的甜約翰現場魅力太強大，所以就留到結束了哈哈。
 
-一直都很想拍到甜約翰的KB手曼達，這次總算如願以償了！！"
+一直都很想拍到甜約翰的 KB 手曼達，這次總算如願以償了！！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A4693.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/retouch_2026020722074543.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">2/7 來電祭</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/Screenshot_20261224_145833_Instagram.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/Screenshot_20261224_145833_Instagram.jpg"
                      data-title="3/21 東吳大學校唱"
-                     data-story="整個二、三月都沒看什麼演出的我已經快沒有靈魂(還被打工轟炸)，所以趁著周末去東吳大學看Sabrina和Pizzali。等待過程中很幸運聽到在別的場地演出的洪佩瑜歌聲，實在是太幸福了！
+                     data-story="整個二、三月都沒看什麼演出的我已經快沒有靈魂（還被打工轟炸），所以趁著周末去東吳大學看 Sabrina 和 Pizzali。等待過程中很幸運聽到在別的場地演出的洪佩瑜歌聲，實在是太幸福了！
 
-其實當天早上到捷運士林站後肚子沒來由地超痛，但身體不舒服還是抵擋不了我想看表演的慾望，所以撐著到了東吳，好在過一個小時後就沒有再繼續痛了，所以我就坐在旁邊一邊排隊一邊織毛線(於是有了首圖的「每次來東吳都好chill」的照片)"
+其實當天早上到捷運士林站後肚子沒來由地超痛，但身體不舒服還是抵擋不了我想看表演的慾望，所以撐著到了東吳。好在過一個小時後就沒有再繼續痛了，所以我就坐在旁邊一邊排隊一邊織毛線（於是有了首圖的「每次來東吳都好 chill」的照片）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/retouch_2026032821383251.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">3/21 東吳大學校唱</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260324_185331.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260324_185331.jpg"
                      data-title="3/24 國北教大草地音樂會"
-                     data-story="會跑這場活動是因為我妹需要現場演出的素材來剪紀錄片(學校課程需要)，剛好那天國北教大請的歌手我滿喜歡的，所以我們就約好要一起去看
+                     data-story="會跑這場活動是因為我妹需要現場演出的素材來剪紀錄片（學校課程需要），剛好那天國北教大請的歌手我滿喜歡的，所以我們就約好要一起去看。
 
 在開演前我們先去了大安吃飯，並造訪了我高中的鹹酥雞愛店，接著提著一堆食物和野餐墊到國北教大享受精彩的表演。當天的天氣非常舒服，是我跑過數一數二舒服的活動！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A6072.jpg"
@@ -389,9 +393,9 @@
 
             <div class="photo-grid">
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260418_162934.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260418_162934.jpg"
                      data-title="4/18 附中冬樂賞"
-                     data-story="今年也回母校看了冬樂賞，不知不覺就連續看了四年！回到熟悉的校園還是最棒哈哈，而且這次居然請了持修(想聽他的現場好久但都沒有機會)
+                     data-story="今年也回母校看了冬樂賞，不知不覺就連續看了四年！回到熟悉的校園還是最棒哈哈，而且這次居然請了持修（想聽他的現場好久但都沒有機會）。
 
 因為這場活動能和去外縣市的高中朋友久違地聚在一起，果然緣分是由附中拉起，也得再由附中連起來！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260418-IMG_6653.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260418-IMG_6784%20(1)%20(1).jpg"
@@ -400,59 +404,59 @@
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260426_101310.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260426_101310.jpg"
                      data-title="4/26 師大校唱"
-                     data-story="這場正式開啟了我2026的「跟著理想混蛋到處跑」之旅XD！
+                     data-story="這場正式開啟了我 2026 的「跟著理想混蛋到處跑」之旅 XD！
 
-因為我們家有公車會到師大，所以對我來說是非常方便的地方。師大採取依序號入場的方式，於是我就早起去那邊拿了號碼牌後就先回家休息了哈哈，可以說是我跑過數一數二悠閒的活動(不然每次跑活動都浪費好幾個小時在等待真的太心酸ㄌ，但我又沒辦法改掉我的前排病哈...)
+因為我們家有公車會到師大，所以對我來說是非常方便的地方。師大採取依序號入場的方式，於是我就早起去那邊拿了號碼牌後就先回家休息了哈哈，可以說是我跑過數一數二悠閒的活動（不然每次跑活動都浪費好幾個小時在等待真的太心酸ㄌ，但我又沒辦法改掉我的前排病哈……）。
 
-果然還是要看理想混蛋我才會有活起來的感覺(？)"
+果然還是要看理想混蛋我才會有活起來的感覺（？）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A7057-1%20(4).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/retouch_2026042721571029%20(2).jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">4/26 師大校唱</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260428_110412.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260428_110412.jpg"
                      data-title="4/28 政大夏日祭典"
-                     data-story="因為朋友是公館青少年鐵粉，有地主優勢的我想說如果沒辦法幫她佔到海景第一排好像太可惜，所以我就蹺了一節必修課去佔位子(那天經過四維道的人應該覺得我們是瘋子哈哈)
+                     data-story="因為朋友是公館青少年鐵粉，有地主優勢的我想說如果沒辦法幫她佔到海景第一排好像太可惜，所以我就蹺了一節必修課去佔位子（那天經過四維道的人應該覺得我們是瘋子哈哈）。
 
-真的很久沒排到杆位了(上一次趴杆好像是去年五月跑理想混蛋活動的時候)，不得不說海景第一排就是爽！跟著朋友一起看館青也很青春好玩(然後Sabrina好漂亮)"
+真的很久沒排到杆位了（上一次趴杆好像是去年五月跑理想混蛋活動的時候），不得不說海景第一排就是爽！跟著朋友一起看館青也很青春好玩（然後 Sabrina 好漂亮）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A7657-1%20(1)%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A7597-1.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">4/28 政大夏日祭典</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260501_134420.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260501_134420.jpg"
                      data-title="5/1 海山高中校唱"
-                     data-story="這場校唱的音響是我跑過最可怕的...原本想要聽完Sabrina再走，但心臟真的太不舒服所以聽完呂允就先撤了...嗚嗚"
+                     data-story="這場校唱的音響是我跑過最可怕的……原本想要聽完 Sabrina 再走，但心臟真的太不舒服，所以聽完呂允就先撤了……嗚嗚。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A8064-1.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">5/1 海山高中校唱</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260505_123630.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260505_123630.jpg"
                      data-title="5/5 宜蘭大學校唱"
-                     data-story="今年第一場的外縣市演出就獻給宜蘭大學了！(會去外縣市都是為了看理想混蛋哈...哈)
+                     data-story="今年第一場的外縣市演出就獻給宜蘭大學了！（會去外縣市都是為了看理想混蛋哈……哈）
 
-我們到宜蘭後就開始下雨，原本想說省錢用走的到宜大，但最後還是向計程車妥協...畢竟不想把自己搞得太郎狽。宜大也是採號碼入場，但因為我早上還有課，所以到現場已經超多人(我拿到1074號...)，好險進場後的位子沒有我想得後面
+我們到宜蘭後就開始下雨，原本想說省錢用走的到宜大，但最後還是向計程車妥協……畢竟不想把自己搞得太狼狽。宜大也是採號碼入場，但因為我早上還有課，所以到現場已經超多人（我拿到 1074 號……），好險進場後的位子沒有我想得後面。
 
-這場理想混蛋難得安可了一首歌，聽到賺到哈哈
+這場理想混蛋難得安可了一首歌，聽到賺到哈哈！
 
-結束後還是在下雨...看來我跟雨的緣分就是從這場開始的、、"
+結束後還是在下雨……看來我跟雨的緣分就是從這場開始的……"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A8305-1.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A8622-1%20(1).jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">5/5 宜蘭大學校唱</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260529_173857.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260529_173857.jpg"
                      data-title="5/29 明志科大校唱"
-                     data-story="很久沒跑戶外場了，這場難得呼吸到來自大自然空氣哈哈。第一次去明志科大，發現那邊的山也是偏陡...走得好累(怎麼去哪裡都在爬山)
+                     data-story="很久沒跑戶外場了，這場難得呼吸到來自大自然的空氣哈哈。第一次去明志科大，發現那邊的山也是偏陡……走得好累（怎麼去哪裡都在爬山）。
 
-Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌總有一工首唱！(真的賺到)"
+Btw 理想混蛋難得在校唱唱《我反芻著你留下的寂寞》，還有新歌《總有一工》首唱！（真的賺到）"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260529-2V8A9455.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260529-2V8A9460.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260529-2V8A8943%20(1).jpg"
                      data-layout="bento-3"
                      onclick="openStory(this)">
@@ -460,33 +464,33 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260602_115615.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260602_115615.jpg"
                      data-title="6/2 玄奘大學校唱"
-                     data-story="當天坐客運前往時，車子經過交大後越來越往山裡開，最終來到一個很偏僻的地方......我整個嚇到，這地方偏僻到根本沒什麼人來看演出哈哈，理想混蛋鼓手上台後還忍不住說：「怎麼人那麼少」(大概就四排而已，朋友表示：「他應該也沒想過自己2026還會說出這句話」)，回程坐計程車回新竹車站時司機還一直和我們說平常這個地方真的沒什麼人來，遇到他算我們幸運
+                     data-story="當天坐客運前往時，車子經過交大後越來越往山裡開，最終來到一個很偏僻的地方……我整個嚇到，這地方偏僻到根本沒什麼人來看演出哈哈，理想混蛋鼓手上台後還忍不住說：「怎麼人那麼少？」（大概就四排而已，朋友表示：「他應該也沒想過自己 2026 還會說出這句話。」）回程坐計程車回新竹車站時，司機還一直和我們說平常這個地方真的沒什麼人來，遇到他算我們幸運。
 
-現在回想起來，我那時能在十二點前回到家根本是奇蹟"
+現在回想起來，我那時能在十二點前回到家根本是奇蹟。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260602-2V8A9792%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260602-2V8A9808.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260602-2V8A9915.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20260603_020647998.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">6/2 玄奘大學校唱</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606_190912.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606_190912.jpg"
                      data-title="6/6 ID音樂節"
-                     data-story="這天除了是ID音樂節外還是理想混蛋演唱會搶票日...不得已只好搶完票再出去(好險有順利搶到)，到音樂節現場後發現朋友們都捨棄大舞台前排，去排理想混蛋下午的純喫茶一日店長活動，在大家的慫恿(？)下我也默默加入了他們的隊伍，因為已經放棄大舞台前排，所以接下來的時間我就自由地在其他場館聽別的歌手唱歌(音樂節就該這樣玩，這場超開心)，理想混蛋的店長活動和演出都結束後我就退到比較遠的地方等徐佳瑩出場，聽到Lala的現場真的好幸福！！！"
-                     data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0143.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0376.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0612.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0755%20(1)%20(1).jpg"
+                     data-story="這天除了是 ID 音樂節外，還是理想混蛋演唱會搶票日……不得已只好搶完票再出去（好險有順利搶到）。到音樂節現場後發現朋友們都捨棄大舞台前排，去排理想混蛋下午的純喫茶一日店長活動，在大家的慫恿（？）下我也默默加入了他們的隊伍。因為已經放棄大舞台前排，所以接下來的時間我就自由地在其他場館聽別的歌手唱歌（音樂節就該這樣玩，這場超開心）。理想混蛋的店長活動和演出都結束後，我就退到比較遠的地方等徐佳瑩出場，聽到 Lala 的現場真的好幸福！！！"
+                     data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0143.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260606-2V8A0755%20(1)%20(1).jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">6/6 ID音樂節</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610_173451.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610_173451.jpg"
                      data-title="6/10 中山醫學大學校唱"
-                     data-story="去這場活動前其實猶豫很久，畢竟台中真的小遠，但在活動前幾天我朋友突然說他們多一張校內票(是免費的)，有這麼好的機會怎麼不去！！於是早上考完期中考後我就速速前往高鐵站。本來以為進場的位子不會太前面，沒想到成功趴杆(又獲得一個絕佳視野)
+                     data-story="去這場活動前其實猶豫很久，畢竟台中真的小遠，但在活動前幾天我朋友突然說他們多一張校內票（是免費的），有這麼好的機會怎麼不去！！於是早上考完期中考後我就速速前往高鐵站。本來以為進場的位子不會太前面，沒想到成功趴杆（又獲得一個絕佳視野）。
 
-因為理想混蛋是第一組演出，所以結束後還很早，於是我和朋友們就去台中SOGO吃海底撈，接著就結束了台中半日遊
+因為理想混蛋是第一組演出，所以結束後還很早，於是我和朋友們就去台中 SOGO 吃海底撈，接著就結束了台中半日遊。
 
-這場是很累，也很佩服自己瘋狂程度的一次活動哈哈，但這邊強烈建議不要那麼衝動(而且高鐵票還是好貴嗚嗚)"
+這場是很累、也很佩服自己瘋狂程度的一次活動哈哈，但這邊強烈建議不要那麼衝動（而且高鐵票還是好貴嗚嗚）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610-2V8A1004.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610-2V8A1243%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260610-2V8A0853.jpg"
                      data-layout="bento-3"
                      onclick="openStory(this)">
@@ -494,11 +498,11 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260621_165010.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260621_165010.jpg"
                      data-title="6/21 夏至音樂節"
-                     data-story="這場的天氣超級超級炎熱，熱到大家都受不了，把東西放在地上後就退到陰影處避暑，我甚至熱到連水都喝不太下......好在太陽下山後有涼快許多
+                     data-story="這場的天氣超級超級炎熱，熱到大家都受不了，把東西放在地上後就退到陰影處避暑，我甚至熱到連水都喝不太下……好在太陽下山後有涼快許多。
 
-這場的視野應該是今年最好的(第一排正中間)，也因此很幸運地和理想混蛋主唱雞丁擊到掌，但是表定的四十分鐘最居然被縮到只剩五首歌......連前面的洪佩瑜也只唱了三首歌(表訂有三十分鐘阿阿)，親愛的主辦你對得起我們這些人嗎嗚嗚"
+這場的視野應該是今年最好的（第一排正中間），也因此很幸運地和理想混蛋主唱雞丁擊到掌，但是表定的四十分鐘最後居然被縮到只剩五首歌……連前面的洪佩瑜也只唱了三首歌（表定有三十分鐘阿阿），親愛的主辦你對得起我們這些人嗎嗚嗚。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260621-2V8A1745.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260621-2V8A1382.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260621-2V8A1518.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20260622_005518329%20(1).jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">6/21 夏至音樂節</div>
@@ -515,15 +519,15 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
 
             <div class="photo-grid">
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801_192836.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801_192836.jpg"
                      data-title="8/1 新月沙灣海洋音樂祭"
-                     data-story="(八月新竹場第一集)
+                     data-story="（八月新竹場第一集）
 
-先說重點：這場活動是我有史以來跑過最可怕的活動
+先說重點：這場活動是我有史以來跑過最可怕的活動。
 
-當初看到活動地點時還想說：「哇在海邊聽理想混蛋也太浪漫了吧！」天真的我小看了八月的新竹海邊，到現場後發現和想像得不太一樣(熱到不行)，進場後因為人很多所以很悶，天氣過於炎熱導致我一度快昏倒在沙灘，最後真的受不了只好在其他歌手演出時先坐下來休息(然後褲子全部都是沙子，超級狼狽)，在理想開演前我的水也快要喝完，為了活下去(？)逼不得已只好從第五排鑽出去後方買喝的後再鑽回來(有夠丟臉)。不僅是天氣讓人崩潰，地點也是......因為新月沙灣位於新竹郊區，非常偏僻，從沙灘走到坐接駁車的路兩旁都是黑的，超級可怕，而主辦準備的接駁車也疏散不了那麼多人潮，所以就有人被工作人員建議先搭別條線離開這邊，再從別的地方叫車回車站，但聽說另一條線走的地方也很偏僻非常難叫到車......我和我朋友則是比較幸運叫到一台計程車(逼不得已還求司機載五個人...不然真的不知道幾點才能離開這個地方)
+當初看到活動地點時還想說：「哇，在海邊聽理想混蛋也太浪漫了吧！」天真的我小看了八月的新竹海邊，到現場後發現和想像得不太一樣（熱到不行），進場後因為人很多所以很悶，天氣過於炎熱導致我一度快昏倒在沙灘，最後真的受不了只好在其他歌手演出時先坐下來休息（然後褲子全部都是沙子，超級狼狽）。在理想開演前我的水也快要喝完，為了活下去（？）逼不得已只好從第五排鑽出去後方買喝的後再鑽回來（有夠丟臉）。不僅是天氣讓人崩潰，地點也是……因為新月沙灣位於新竹郊區，非常偏僻，從沙灘走到坐接駁車的路兩旁都是黑的，超級可怕，而主辦準備的接駁車也疏散不了那麼多人潮，所以就有人被工作人員建議先搭別條線離開這邊，再從別的地方叫車回車站，但聽說另一條線走的地方也很偏僻、非常難叫到車……我和我朋友則是比較幸運叫到一台計程車（逼不得已還求司機載五個人……不然真的不知道幾點才能離開這個地方）。
 
-雖然這場真的很可怕，但理想混蛋準備的歌單完全是演唱會等級...好我瞬間釋懷了"
+雖然這場真的很可怕，但理想混蛋準備的歌單完全是演唱會等級……好，我瞬間釋懷了。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801-2V8A2135.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801-2V8A2405.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801-2V8A2825%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260801-2V8A1929.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/2V8A2499%20(1).jpg"
                      data-layout="bento-5"
                      onclick="openStory(this)">
@@ -531,63 +535,63 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260819_182559.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260819_182559.jpg"
                      data-title="8/19 竹蓮寺音樂活動"
-                     data-story="(八月新竹場第二集)
+                     data-story="（八月新竹場第二集）
 
-前情提要：我16-18號和朋友去台東玩，18號晚上十一點才到家
+前情提要：我 16–18 號和朋友去台東玩，18 號晚上十一點才到家。
 
-18號回台北後19號又跑新竹，很不巧的是看演出當天是早十的班，完全累到不行，當時又和家人有一些爭執，所以到新竹後可以說是身心俱疲，然後還很倒楣地遇到大雨......而且雨還越下越大(崩潰到不行)，因為穿雨衣所以很悶加上天氣也滿熱的，結束後我的汗還有雨水把衣服用到全濕(一路濕回台北的那種)，好險當時在包包挖到一條樂團毛巾，就一路披回台北了......
+18 號回台北後 19 號又跑新竹，很不巧的是看演出當天是早十的班，完全累到不行，當時又和家人有一些爭執，所以到新竹後可以說是身心俱疲，然後還很倒楣地遇到大雨……而且雨還越下越大（崩潰到不行）。因為穿雨衣所以很悶，加上天氣也滿熱的，結束後我的汗還有雨水把衣服用到全濕（一路濕回台北的那種），好險當時在包包挖到一條樂團毛巾，就一路披回台北了……
 
-回家後沒有感冒也是奇蹟"
+回家後沒有感冒也是奇蹟。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260819-2V8A2974%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260819-2V8A3327.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">8/19 竹蓮寺音樂活動</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260829_173524.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260829_173524.jpg"
                      data-title="8/29 義民祭"
-                     data-story="(八月新竹場第三集)
+                     data-story="（八月新竹場第三集）
 
-咪拿桑！新竹第三集來了
+咪拿桑！新竹第三集來了。
 
-連我自己都不敢相信我八月居然去了三次新竹(會被家人說太瘋狂不是沒理由的)，而這次......又遇到大雨......誰懂我當時崩潰的心情，但這場活動算是滿大型的音樂活動，所以現場的規劃其實還不錯(有靠背椅子能坐)，我就這樣穿著雨衣坐在椅子上被水沖刷了幾個小時......我真的太謝謝新竹了(還好晚上就沒甚麼雨了)
+連我自己都不敢相信我八月居然去了三次新竹（會被家人說太瘋狂不是沒理由的），而這次……又遇到大雨……誰懂我當時崩潰的心情！但這場活動算是滿大型的音樂活動，所以現場的規劃其實還不錯（有靠背椅子能坐），我就這樣穿著雨衣坐在椅子上被水沖刷了幾個小時……我真的太謝謝新竹了（還好晚上就沒甚麼雨了）。
 
-我當時甚至累到在前面藝人表演時睡著XDDD(覺得很抱歉又有點好笑)，但不得不說，這場活動的視訊和燈光效果甚至音響都非常讚"
+我當時甚至累到在前面藝人表演時睡著 XDDD（覺得很抱歉又有點好笑），但不得不說，這場活動的視訊和燈光效果甚至音響都非常讚。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260829-2V8A4344.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260829-2V8A3774.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">8/29 義民祭</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/ANT01486.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/ANT01486.jpg"
                      data-title="9/3 台大新生季"
                      data-story="九月終於回到台北看表演了哈哈，有冷氣和椅子真的太舒服了！
 
 謝謝台大邀請理想混蛋來演出，讓我們假裝了一次自己是台大新生！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260903-2V8A4704%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260903-2V8A4861.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260903-2V8A5149.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260903-2V8A5268.jpg"
                      onclick="openStory(this)">
-                <div class="gig-title">9/1 台大新生季</div>
+                <div class="gig-title">9/3 台大新生季</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260913_175249.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260913_175249.jpg"
                      data-title="9/13 館青ZEPP專場"
-                     data-story="因為館青的貝斯手婉鈴要去美國讀研究所，所以這場專場是五個人最後一次一起演出......
+                     data-story="因為館青的貝斯手婉鈴要去美國讀研究所，所以這場專場是五個人最後一次一起演出……
 
-這場好像是我今年哭最慘的一場......"
+這場好像是我今年哭最慘的一場……"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260913_202035.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">9/13 館青ZEPP專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260918_192841.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260918_192841.jpg"
                      data-title="9/18 呂允ZEPP專場"
                      data-story="一直以來都很喜歡呂允的音樂，總算被我搶到票了！
 
-原本以為坐二樓沒甚麼驚喜(？)，誰知道中間呂允直接來二樓唱，我們瞬間變成搖滾區，而且我還很幸運地是走道位，超爽！！"
+原本以為坐二樓沒甚麼驚喜（？），誰知道中間呂允直接來二樓唱，我們瞬間變成搖滾區，而且我還很幸運地是走道位，超爽！！"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260918-2V8A5964.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20260918-2V8A5696.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">9/18 呂允ZEPP專場</div>
@@ -604,22 +608,22 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
 
             <div class="photo-grid">
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261017_132538.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261017_132538.jpg"
                      data-title="10/17、18理想混蛋專場"
-                     data-story="期待了好久的理想混蛋專場！！雖然這場和去年是同一個巡迴，但發了新專輯的他們也帶來了不少新歌首唱，演唱會的點歌環節也比去年精彩好多(歌單和點歌粉絲的部分)
+                     data-story="期待了好久的理想混蛋專場！！雖然這場和去年是同一個巡迴，但發了新專輯的他們也帶來了不少新歌首唱，演唱會的點歌環節也比去年精彩好多（歌單和點歌粉絲的部分）。
 
-是說高雄真的全年皆夏......好熱"
+是說高雄真的全年皆夏……好熱。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261017-2V8A7492.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261017-2V8A7521%20(1)%20(2).jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">10/17、18理想混蛋專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/1793438823679.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/1793438823679.jpg"
                      data-title="10/31 華航馬拉松音樂會"
-                     data-story="這場活動應該是今年跑過天氣最舒服的，而且因為是萬聖節，所以人沒有想像中多(大家可能都跑出去玩了)
+                     data-story="這場活動應該是今年跑過天氣最舒服的，而且因為是萬聖節，所以人沒有想像中多（大家可能都跑出去玩了）。
 
-但是這場的燈光也是我跑過的現場中數一數二爛的、、大頂光是要怎麼拍！！(華航不要鬧了)"
+但是這場的燈光也是我跑過的現場中數一數二爛的……大頂光是要怎麼拍！！（華航不要鬧了）"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20261108_234637895%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20261101_223457884.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20261101_002149444.jpg"
                      data-layout="bento-3"
                      onclick="openStory(this)">
@@ -627,35 +631,35 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261129_150312.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261129_150312.jpg"
                      data-title="11/29 MAMAMOO 台北演唱會"
-                     data-story="2022沒有搶到媽木台灣演唱會的門票，四年後總算被我搶到了吧！(沒想到等這個完整體演唱會一等就是四年嗚嗚)
+                     data-story="2022 沒有搶到媽木台灣演唱會的門票，四年後總算被我搶到了吧！（沒想到等這個完整體演唱會一等就是四年嗚嗚）
 
-早上因為打工的主管排錯班，所以我只好先當打工仔，接著在演出開始前極限衝刺到小巨蛋，還好在開演前兩分鐘成功有找到座位坐下(是要多趕)。雖然已經好幾年沒在聽韓文歌了，但某些經典歌曲前奏播放的那刻還是覺得好感動......"
+早上因為打工的主管排錯班，所以我只好先當打工仔，接著在演出開始前一小時極限衝刺到小巨蛋，還好在開演前兩分鐘有成功找到座位坐下（是要多趕）。雖然已經好幾年沒在聽韓文歌了，但某些經典歌曲前奏播放的那刻還是覺得好感動……"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261129_173703.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">11/29 MAMAMOO 台北演唱會</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261205_212516.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261205_212516.jpg"
                      data-title="12/5 Match Taipei 理想混蛋之夜音樂活動"
-                     data-story="真的沒想到看理想混蛋演出會看到酒吧......乖乖女我本人(？)因為沒去過酒吧所以非常緊張，早上還問同事去酒吧有什麼不會醉的酒可以點(但最後還是點了無糖茶)
+                     data-story="真的沒想到看理想混蛋演出會看到酒吧……乖乖女我本人（？）因為沒去過酒吧所以非常緊張，早上還問同事去酒吧有什麼不會醉的酒可以點（但最後還是點了無糖茶）。
 
-雖然這場活動只有理想混蛋主唱出席，但還是算滿好玩的一場哈哈，而且現場都是粉絲為主，就很像一般的演出活動現場(但我為了他唱的一首歌花了一千二也是有點想苦笑)"
+雖然這場活動只有理想混蛋主唱出席，但還是算滿好玩的一場哈哈，而且現場都是粉絲為主，就很像一般的演出活動現場（但我為了他唱的一首歌花了一千二也是有點想苦笑）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261205-2V8A9221.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20261207_101158079.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">12/5 Match Taipei 理想混蛋之夜音樂活動</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209_130619.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209_130619.jpg"
                      data-title="12/9 東海大學校唱"
-                     data-story="其實本來不打算跑這場活動(六月的經驗有點太累)，但活動前幾天過得真的太不順，讓我覺得自己繼續留在台北會瘋掉，一個衝動之下就買了客運和高鐵票......
+                     data-story="其實本來不打算跑這場活動（六月的經驗有點太累），但活動前幾天過得真的太不順，讓我覺得自己繼續留在台北會瘋掉，一個衝動之下就買了客運和高鐵票……
 
-耳聞東海大學的牛奶很有名，所以我下車後就直奔乳品小棧觀光，結果發現他們一瓶小小的保久乳就要四十塊也滿貴的(但那天很幸運碰到全館打九折)，來都來了不買一下不行吧，所以我就買了四瓶奶茶回去哈哈(做到觀光客的義務很開心)
+耳聞東海大學的牛奶很有名，所以我下車後就直奔乳品小棧觀光，結果發現他們一瓶小小的保久乳就要四十塊也滿貴的（但那天很幸運碰到全館打九折），來都來了不買一下不行吧，所以我就買了四瓶奶茶回去哈哈（做到觀光客的義務很開心）。
 
-因為接近期末週，在外面排隊等待進場時還一直抱著筆電處理課程的東西(朋友直接傻眼)，甚至進場後還一直被訊息轟炸，我好崩潰嗚嗚，但還是好險有選擇來台中，不然留在台北我一定會更崩潰......"
+因為接近期末週，在外面排隊等待進場時還一直抱著筆電處理課程的東西（朋友直接傻眼），甚至進場後還一直被訊息轟炸，我好崩潰嗚嗚，但還是好險有選擇來台中，不然留在台北我一定會更崩潰……"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209-2V8A0255.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209-2V8A9793%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209-2V8A9981.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209-2V8A0248%20(1).jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261209-2V8A0154.jpg"
                      data-layout="bento-5"
                      onclick="openStory(this)">
@@ -663,57 +667,57 @@ Btw理想混蛋難得在校唱唱我反芻著你留下的寂寞，還有新歌�
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261210_191717.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261210_191717.jpg"
                      data-title="12/10 LAWA 台北專場"
                      data-story="因為這場是無序號排隊入場，讓我一開始有點不知道要幾點去才會比較前面，然後那天又下雨讓我有點懶得太早過去哈哈，所以開場前一個半小時才到，結果還是很幸運站在第三排！
 
-LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般的影片帶觀眾進入LAWA的世界，接著依照序章的不同演出相對應的歌，讓我感到驚喜的是整場專場的換場都順暢到不行，彷彿置身於電影裡，燈光設計也非常豐富(氛圍滿滿)，不敢相信在The Wall這個小小的livehouse能演出這種高規格的表演，更不敢相信在台上的LAWA只有23歲就如此有才華(只花700元就能看到這樣的演出根本是中樂透)
+LAWA 的專場應該是我今年看過最印象深刻的，開場先用電影般的影片帶觀眾進入 LAWA 的世界，接著依照序章的不同演出相對應的歌，讓我感到驚喜的是整場專場的換場都順暢到不行，彷彿置身於電影裡，燈光設計也非常豐富（氛圍滿滿）。不敢相信在 The Wall 這個小小的 livehouse 能演出這種高規格的表演，更不敢相信在台上的 LAWA 只有 23 歲就如此有才華（只花 700 元就能看到這樣的演出根本是中樂透）。
 
-結束後我就買了LAWA的卡帶參加簽名會，因為是新買的所以還沒拆膜，輪到我簽名時他們還很驚訝地問我不拆直接簽嗎，當時我看到後面還很多人在等就不好意思讓大家等我拆哈哈哈，現在真的滿後悔當初不拆的(要研究一下如何在不破壞簽名的狀況下把膜拿下來看卡帶裡面的內容...)"
+結束後我就買了 LAWA 的卡帶參加簽名會，因為是新買的所以還沒拆膜，輪到我簽名時他們還很驚訝地問我不拆直接簽嗎，當時我看到後面還很多人在等就不好意思讓大家等我拆哈哈哈，現在真的滿後悔當初不拆的（要研究一下如何在不破壞簽名的狀況下把膜拿下來看卡帶裡面的內容……）。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261210_195724.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">12/10 LAWA 台北專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212_145537.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212_145537.jpg"
                      data-title="12/12 旅饗頭份 冬聚戀歌音樂活動"
-                     data-story="活動前幾天朋友突然和我說這場活動有設搖滾區，進場資格就是拿到首圖的「頭份小燈箱」，拿到這個燈箱的方法有：1、12/11到活動場地打卡 2、當天去現場闖關(發完為止) 3、當天在市集消費滿200元(每攤12個發完為止)......對一個台北人來說根本只有闖關和消費能讓我選哈哈(結果闖關的燈箱好像當天早上九點多就發完了)(我甚至下午兩點才會到、、)，好在我到現場後馬上找到一家剛開的攤販，買了一瓶蔓越莓汁和一個超貴的達克瓦茲後成功得到這個小燈箱
+                     data-story="活動前幾天朋友突然和我說這場活動有設搖滾區，進場資格就是拿到首圖的「頭份小燈箱」，拿到這個燈箱的方法有：1、12/11 到活動場地打卡；2、當天去現場闖關（發完為止）；3、當天在市集消費滿 200 元（每攤 12 個發完為止）……對一個台北人來說根本只有闖關和消費能讓我選哈哈（結果闖關的燈箱好像當天早上九點多就發完了，我甚至下午兩點才會到……），好在我到現場後馬上找到一家剛開的攤販，買了一瓶蔓越莓汁和一個超貴的達克瓦茲後成功得到這個小燈箱。
 
-原本以為主辦畫的搖滾區塞不下那麼多人(因為他的燈箱感覺發很多)，沒想到進場後比我想得寬廣許多，所以我就鋪了野餐墊坐著等待正式開演，途中還和朋友去市集區買飲料(非常愜意)。這場的舞台有階梯可以讓藝人走下來，站在側邊第三排的我們本來想說如果藝人下來和觀眾互動應該輪不到我們，沒想到我們前面有一位冰球樂團的粉絲看我們想和理想混蛋互動後就讓位子給我們，於是擊掌又Get!
+原本以為主辦畫的搖滾區塞不下那麼多人（因為他的燈箱感覺發很多），沒想到進場後比我想得寬廣許多，所以我就鋪了野餐墊坐著等待正式開演，途中還和朋友去市集區買飲料（非常愜意）。這場的舞台有階梯可以讓藝人走下來，站在側邊第三排的我們本來想說如果藝人下來和觀眾互動應該輪不到我們，沒想到我們前面有一位冰球樂團的粉絲看我們想和理想混蛋互動後就讓位子給我們，於是擊掌又 Get！
 
-其實去年差不多這個時候我也有到對面的竹南運動公園(這次在頭份運動公園)看理想混蛋，當時冷到我回家直接感冒，沒想到今年會那麼熱哈哈"
+其實去年差不多這個時候我也有到對面的竹南運動公園（這次在頭份運動公園）看理想混蛋，當時冷到我回家直接感冒，沒想到今年會那麼熱哈哈。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212-2V8A0429.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212-2V8A0379.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212-2V8A0488.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261212-2V8A0585.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">12/12 旅饗頭份 冬聚戀歌音樂活動</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261220_114410.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261220_114410.jpg"
                      data-title="12/20 北一女中舞會"
-                     data-story="感覺12月前半月一直跑到中部看理想混蛋，下半月他們好不容易回到台北表演(台北人感到開心)，但這場的天氣非常不給力，超冷又下雨......我彷彿瞬間回到八月的新竹場們，因為我們家沒有小的摺疊椅，所以我只能帶野餐墊坐著，沒想到雨實在下太大，我的野餐墊直接積水，褲子也濕了一大片......好險演出開始後就沒什麼雨了
+                     data-story="感覺 12 月前半月一直跑到中部看理想混蛋，下半月他們好不容易回到台北表演（台北人感到開心），但這場的天氣非常不給力，超冷又下雨……我彷彿瞬間回到八月的新竹場們。因為我們家沒有小的摺疊椅，所以我只能帶野餐墊坐著，沒想到雨實在下太大，我的野餐墊直接積水，褲子也濕了一大片……好險演出開始後就沒什麼雨了。
 
-理想演出結束後我就退到比較遠的地方等館青表演，哇...冷到不行哈哈"
+理想演出結束後我就退到比較遠的地方等館青表演，哇……冷到不行哈哈。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261220-2V8A1336.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/MEITU_20261220_234038132.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261220-2V8A1511.jpg, https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261220-2V8A1950.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">12/20 北一女中舞會</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261225_185417.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261225_185417.jpg"
                      data-title="12/25 南西肯恩台北專場"
-                     data-story="一直覺得南西肯恩的音樂是能夠接住所有人的解藥，雖然這次沒有搶到比較前面的序號，但在後面聽著也被治癒到了。第一次去Legacy Tera，那裡比我想得大很多耶哈哈
+                     data-story="一直覺得南西肯恩的音樂是能夠接住所有人的解藥，雖然這次沒有搶到比較前面的序號，但在後面聽著也被治癒到了。第一次去 Legacy Tera，那裡比我想得大很多耶哈哈。
 
-還有南西肯恩的粉絲是人均主唱嗎，合唱也太好聽了吧嗚嗚，是我聽過最溫暖的合唱"
+還有南西肯恩的粉絲是人均主唱嗎，合唱也太好聽了吧嗚嗚，是我聽過最溫暖的合唱。"
                      data-modal-imgs="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/20261225_214708.jpg"
                      onclick="openStory(this)">
                 <div class="gig-title">12/25 南西肯恩台北專場</div>
               </div>
 
               <div class="gig-card">
-                <img src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/Screenshot_20261228_173129_Gmail.jpg"
+                <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/janetpan07-lab/2026-moments-photos/main/Screenshot_20261228_173129_Gmail.jpg"
                      data-title="12/31 台中、雲林跨年"
-                     data-story="還沒有去所以不知道會發生甚麼事哈哈，但預計早上會先到台中水湳等理想混蛋唱完開場後直衝雲林等他們的跨後(好瘋)，隔天再回台北
+                     data-story="還沒有去所以不知道會發生甚麼事哈哈，但預計早上會先到台中水湳等理想混蛋唱完開場後直衝雲林等他們的跨後（好瘋），隔天再回台北。
 
 祝我好運！"
                      onclick="openStory(this)">
@@ -725,8 +729,29 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
         </div>
       </div>
 
-      <p id="contact" style="margin-top: 28px; scroll-margin-top: 100px;">The End</p>
-    </div>
+      <!-- RECAP 總結區塊 -->
+      <h1 id="recap" style="text-align: center; margin-top: 64px; margin-bottom: 32px; scroll-margin-top: 100px;">RECAP 總結</h1>
+      <div style="background-color: rgba(215, 207, 198, 0.38); backdrop-filter: blur(8px); color: #2c2521; border-radius: 16px; padding: 36px 32px; border: 1px solid rgba(255, 255, 255, 0.25);">
+        <h3 style="margin-top: 0; margin-bottom: 16px; font-size: 22px; color: #1f1a17; text-align: center;">
+          感謝瘋狂的自己！2026 Bye Bye
+        </h3>
+        <p style="line-height: 1.95; font-size: 16px; margin: 0 0 14px 0;">
+          滿訝異自己居然每一場活動發生的事情都記得一清二楚（但有些可能會寫太多的故事就先 pass 了），覺得經過 2026 的瘋狂也成長了不少。我們家管得不算太嚴也不怎麼鬆，以前只要我想跑外縣市的活動我媽就一定會跟著去，但我今年可能真的跑太多地方了（她也沒那麼多時間陪一個瘋子到處跑），所以就乾脆放我自己去外縣市自生自滅（？？？）。前陣子問我媽：
+        </p>
+        <div style="line-height: 1.5; font-size: 16px; margin: 4px 0 16px 0; color: #2b221e;">
+          <p style="margin: 0 0 4px 0;">我：「那你會讓妹妹自己一個人去外縣市嗎？」（我和我妹是雙胞胎）</p>
+          <p style="margin: 0 0 4px 0;">媽：「當然不會啊，會讓你自己去是因為你感覺身經百戰了。」</p>
+          <p style="margin: 0;">我：「……」</p>
+        </div>
+        <p style="line-height: 1.95; font-size: 16px; margin: 0 0 22px 0;">
+          但確實，加上暑假和朋友們出去玩的地方，我今年應該去了三分之二個台灣縣市哈哈。希望 2027 還能繼續跟著喜歡的樂團去到更多地方，帶著得了「不出門就會死」的病的我漂流到不同城市吧！！！
+        </p>
+        <div style="text-align: center; padding-top: 16px; border-top: 1px solid rgba(43, 34, 30, 0.22); font-size: 14px; color: #4a3f39; letter-spacing: 1px;">
+          — 2026 活動全紀錄・潘怡臻 —
+        </div>
+      </div>
+
+    </div><!-- 結束左欄 (.left-column) -->
 
     <!-- 右欄：深色活動結算框框 -->
     <aside class="right-sidebar">
@@ -734,11 +759,11 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
         2026參與活動結算
       </h3>
       <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid #8c5a44;">
-        (專場、商演、校唱、音樂祭)
+        （專場、商演、校唱、音樂祭）
       </h4>
       <div style="background-color: #3a2e28; padding: 10px 14px; border-radius: 10px; line-height: 1.5; margin-bottom: 16px; font-size: 14px;">
-        最近IG好像很流行這個模板<br>
-        我也來填填看好了&gt;&lt;
+        最近 IG 好像很流行這個模板，<br>
+        我也來填填看好了 &gt;&lt;
       </div>
 
       <ul style="list-style: none; padding: 0; margin: 0; line-height: 2.2; font-size: 15px; color: #e0e0e0;">
@@ -749,21 +774,21 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
         <li>03 最難搶到的</li>
         <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">MAMAMOO World Tour in Taipei</h4>
         <li>04 視野最好的</li>
-        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">海景第一排的校唱商演們......(中山醫、夏至音樂節)</h4>
+        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">海景第一排的校唱商演們……（中山醫、夏至音樂節）</h4>
         <li>05 最划算的</li>
         <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">LAWA《活著的副作用：服用現場》台北專場</h4>
         <li>06 體感最差的</li>
-        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">新月沙灣海洋音樂祭(我以為我會鼠在裡面...太熱...)</h4>
+        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">新月沙灣海洋音樂祭（我以為我會鼠在裡面……太熱……）</h4>
         <li>07 福利最好的</li>
-        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">夏至音樂節(因為有擊到掌)、旅饗頭份 冬聚戀歌(舒服+有擊到掌ㄏㄏ)</h4>
+        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">好像沒有...(因為沒有參加什麼有福利的演唱會哈哈)</h4>
         <li>08 後遺症最嚴重的</li>
         <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">理想混蛋《不是因為天氣晴朗才見面》高雄巨蛋</h4>
         <li>09 年度最愛的</li>
-        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">我選不出來......</h4>
+        <h4 style="font-size: 15px; margin-top: 0; margin-bottom: 0px; color: #a8a29e;">我選不出來……只要不是下大雨或太熱的活動都愛啦</h4>
       </ul>
     </aside>
 
-  </div>
+  </div><!-- 結束雙欄大盒子 (.main-layout) -->
 
   <!-- 彈窗 -->
   <div id="storyModal" class="modal-overlay" onclick="closeStory()">
@@ -782,10 +807,41 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
   </div>
 
   <script>
+    // 等畫面文字與首圖先出來後，再背景掛載整頁大背景圖，避免首屏塞車
+    window.addEventListener('load', function() {
+      const bgUrl = document.body.getAttribute('data-bg');
+      if (!bgUrl) return;
+      const bgImg = new Image();
+      bgImg.onload = function() {
+        document.body.style.backgroundImage = "url('" + bgUrl + "')";
+      };
+      bgImg.src = bgUrl;
+    });
+
     let currentStoryIndex = -1;
+    const preloadedSet = new Set();
 
     function getAllGigImages() {
       return Array.from(document.querySelectorAll('.gig-card img'));
+    }
+
+    function getModalImgList(img) {
+      const imgsAttr = img.getAttribute('data-modal-imgs');
+      return imgsAttr
+        ? imgsAttr.split(',').map(s => s.trim()).filter(Boolean)
+        : [img.getAttribute('src')];
+    }
+
+    function preloadNeighborStories(index, allImgs) {
+      [index + 1, index - 1].forEach(function(neighborIdx) {
+        if (neighborIdx < 0 || neighborIdx >= allImgs.length) return;
+        getModalImgList(allImgs[neighborIdx]).forEach(function(src) {
+          if (preloadedSet.has(src)) return;
+          preloadedSet.add(src);
+          const loader = new Image();
+          loader.src = src;
+        });
+      });
     }
 
     function openStory(img) {
@@ -800,15 +856,12 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
         gallery.classList.add(layout);
       }
 
-      const imgsAttr = img.getAttribute('data-modal-imgs');
-      const imgList = imgsAttr
-        ? imgsAttr.split(',').map(s => s.trim()).filter(Boolean)
-        : [img.getAttribute('src')];
-
+      const imgList = getModalImgList(img);
       const isSingle = imgList.length === 1;
 
       imgList.forEach(function(src) {
         const newImg = document.createElement('img');
+        newImg.decoding = 'async';
         if (isSingle) newImg.classList.add('single-photo');
         newImg.src = src;
         newImg.onload = function() {
@@ -829,6 +882,8 @@ LAWA的專場應該是我今年看過最印象深刻的，開場先用電影般�
       const modal = document.getElementById('storyModal');
       modal.style.display = 'flex';
       modal.querySelector('.modal-box').scrollTop = 0;
+
+      preloadNeighborStories(currentStoryIndex, allImgs);
     }
 
     function changeStory(step) {
